@@ -1,0 +1,7 @@
+An Information System (IS) is a computer-based system that collects data from various sources, processes it into meaningful information, stores it securely, and distributes it to users to support planning, decision-making, coordination, and control.
+Real-life example: At a university, raw data such as student registration details, course enrollments, examination marks, and fee payments are collected daily. The IS processes this data to generate reports such as:
+Data: Raw facts and figures (e.g., daily sales amounts, student marks)
+Information: Processed data that is meaningful (e.g., monthly sales report)
+System: A set of interrelated components working together to achieve a goal
+Management: Planning, organizing, leading, and controlling organizational resources
+Example: Daily sales figures in a shop are data. A weekly sales summary showing best-selling products is information.

@@ -1,0 +1,126 @@
+Lesson 2 - Computer and Operating System Concepts
+
+1. Introduction to Computers
+1.1 Definition of a Computer
+A computer is an electronic device that can:
+1.Accept data (input)
+2.Process data according to instructions (processing)
+3.Produce results (output)
+4.Store data for future use (storage)
+Key Points:
+?Computers follow the Input-Process-Output (IPO) model.
+?Can perform arithmetic, logical, and decision-making operations.
+Real-world example: ATMs accept input (card + PIN), process transactions, and display output (balance/receipt).
+
+1.2 Characteristics of Computers
+1.Speed: Can perform millions of operations per second.
+oExample: Modern processors like Intel i9 can execute billions of instructions per second.
+2.Accuracy: Very low error rate; errors usually due to human input or software bugs.
+3.Automation: Can perform tasks automatically once programmed.
+4.Storage: Stores large volumes of data for future retrieval.
+5.Versatility: Can perform multiple tasks from gaming to scientific research.
+6.Connectivity: Can communicate with other computers via networks.
+
+1.3 Classification of Computers
+1.By Size:
+oSupercomputers ? e.g., IBM Summit (scientific simulations)
+oMainframes ? e.g., IBM Z series (banking)
+oMinicomputers ? e.g., PDP-11 (industrial control)
+oMicrocomputers/PCs ? e.g., Dell, HP desktops
+oMobile computers ? Smartphones, tablets
+2.By Function:
+oAnalog ? Measure physical quantities (temperature sensors)
+oDigital ? Work with discrete data (0s and 1s)
+oHybrid ? Combine analog and digital features (modern medical devices)
+
+2. Computer Components
+2.1 Hardware
+?Physical components of a computer.
+?Examples:
+oInput devices: Keyboard, mouse, scanner
+oProcessing unit: CPU (Central Processing Unit)
+oMemory: RAM, ROM
+oOutput devices: Monitor, printer
+oStorage devices: Hard disk, SSD
+
+2.2 Software
+?Programs or instructions that tell hardware what to do.
+?Types:
+1.System Software: OS, utilities
+2.Application Software: Word processors, browsers
+?Example: Microsoft Word is an application; Windows 11 is a system software.
+
+3. Introduction to Operating Systems (OS)
+3.1 Definition
+An Operating System (OS) is software that manages hardware and software resources and provides common services for computer programs.
+Analogy: OS is like a manager coordinating staff (hardware) to perform tasks efficiently.
+
+3.2 Functions of an OS
+1.Process Management
+oManages CPU scheduling and execution of programs.
+oExample: Running multiple applications (browser, music player, antivirus) simultaneously.
+2.Memory Management
+oAllocates and tracks memory for running programs.
+oExample: Ensures Chrome doesn’t use all RAM, leaving room for other apps.
+3.File System Management
+oHandles storage, retrieval, and organization of files.
+oExample: Creating, reading, updating, or deleting files on a hard disk.
+4.Device Management
+oControls input/output devices like printers, keyboards, USB drives.
+5.User Interface (UI)
+oProvides a way for users to interact with the computer.
+oExample: Graphical UI (Windows, macOS), Command-line (Linux terminal)
+6.Security and Access Control
+oProtects data from unauthorized access.
+oExample: User accounts, passwords, file permissions.
+7.Networking
+oProvides communication between computers on a network.
+oExample: Windows networking for file sharing and internet access.
+
+3.3 Types of Operating Systems
+1.Batch Operating System
+oExecutes jobs in batches without user interaction.
+oExample: Early IBM mainframes for payroll.
+2.Time-Sharing / Multi-User OS
+oMultiple users share CPU time.
+oExample: UNIX systems in universities.
+3.Distributed OS
+oControls multiple connected computers as a single system.
+oExample: Google’s cloud infrastructure.
+4.Real-Time OS
+oProvides immediate response to input.
+oExample: Airplane control systems, medical devices.
+5.Mobile OS
+oSpecifically for smartphones/tablets.
+oExample: Android, iOS
+
+3.4 Examples of Popular OS
+?Windows 10/11 ? Personal computers
+?macOS ? Apple devices
+?Linux (Ubuntu, RedHat) ? Servers, development
+?Android ? Smartphones
+?iOS ? iPhones, iPads
+
+4. Relationship Between Hardware and OS
+Component	Role of OS
+CPU	Schedules and executes processes
+Memory	Allocates space for programs and data
+Input	Manages input devices and data reception
+Output	Manages output devices to display results
+Storage	Manages data storage and retrieval
+Example: When you print a document, the OS communicates between the word processor, printer driver, and the printer hardware.
+
+5. Summary
+1.Computers consist of hardware and software, working together to process data.
+2.An operating system is a vital system software managing resources and enabling user interaction.
+3.OS functions include process, memory, file, and device management, as well as security and networking.
+4.Types of OS are designed to meet different user needs: batch, time-sharing, distributed, real-time, and mobile systems.
+
+6. Suggested Questions For Topic Revision
+1.Define a computer and explain the IPO model.
+2.What are the main functions of an operating system? Give examples.
+3.Compare batch and real-time operating systems.
+4.Explain how the OS interacts with hardware using a real-world scenario.
+5.List and describe three types of operating systems for personal and mobile devices.
+
+

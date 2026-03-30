@@ -1,0 +1,36 @@
+Lesson 1 - History of Computing
+1. Introduction to Computing
+Definition
+Computing is the process of performing calculations, processing information, and solving problems using devices (manual, mechanical, or electronic).
+Computer: A machine that can accept data, process it according to instructions, and output information.
+Importance of Computing History
+Helps understand evolution of technology.
+Provides context for modern computing innovations.
+Demonstrates how problem-solving techniques evolved from manual to automated systems.
+Real-world example: Modern banking systems rely on principles of computing developed in early electronic computers.
+
+2. Pre-Mechanical Computing (Before 1600s)
+2.1 Early Counting Tools
+Tally sticks: Used for record-keeping in ancient Mesopotamia.
+Abacus (~2700 BCE, China):
+oFrame with beads to perform arithmetic.
+oStill used in some schools for teaching math fundamentals.
+Antikythera Mechanism (c. 100 BCE, Greece):
+oAstronomical calculator predicting positions of planets.
+oEarly example of an analog computational device.
+Classroom demonstration idea: Show a simple abacus and demonstrate addition/multiplication.
+
+2.2 Medieval and Renaissance Tools
+Napier’s Bones (1617):
+oRods inscribed with numbers for multiplication/division.
+Slide Rule (1620s):
+oBased on logarithms; widely used by engineers until the 1970s.
+oExample: NASA engineers used slide rules during Apollo missions.
+Note: These devices show early human attempts to reduce manual calculations.
+
+3. Mechanical Computing (1600s – 1940s)
+3.1 Mechanical Calculators
+Pascaline (1642, Blaise Pascal):
+oPerformed addition and subtraction.
+Step Reckoner (1673, Gottfried Leibniz):
+oPerformed multiplication and division.
