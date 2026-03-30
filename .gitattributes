@@ -1,0 +1,16 @@
+* text=auto
+*.md text
+*.yml text
+*.yaml text
+*.sh eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary

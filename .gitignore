@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+.env
+venv/
+
+# OS files
+Thumbs.db
+.idea/
+.vscode/
+
+# Build artifacts
+dist/
+build/
+
+# IDE files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Local environment
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
